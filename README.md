@@ -129,8 +129,8 @@ Refreshing the page shows the load balancer alternating between instances. Durin
 Prerequisites: an AWS account, AWS CLI v2 configured, Bash, Python 3.
 
 ```bash
-git clone https://github.com/Sherif-Omar95/a-test.git
-cd a-test
+git clone https://github.com/Sherif-Omar95/Web-Application-on-AWS.git
+cd Web-Application-on-AWS
 export AWS_REGION=us-east-1
 ALERT_EMAIL=sherifabdelaziz18.com ./scripts/deploy.sh
 ```
